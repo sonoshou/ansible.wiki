@@ -95,9 +95,9 @@ failed_when: command1_result.stdout.find('評価したい文字列') == -1
 
 `state`には以下の３種類のいずれかを指定する。
 
-present：インストールされていること。
-latest：最新に更新する。
-absent：インストールされていない。
+1. present：インストールされていること。
+1. latest：最新に更新する。
+1. absent：インストールされていない。
 
 新規インストールをするために、  
 `become_user`で`root`を指定する。
